@@ -6,17 +6,20 @@ aliases: ["/portfolio/"]
 
 <div class="work-page">
 <div class="hero">
-<p>Four case studies in using paid media — across consumer and retail — to drive measurable business results for major CPG and financial brands.</p>
+<p>Four case studies in using paid media to drive measurable business results for major CPG and financial brands, plus recognition for the work and an AI workflow I built.</p>
 <a class="btn" href="/pdfs/Brandon_Goodman_Case_Studies.pdf">Download case studies (PDF)</a>
 </div>
 
 <nav class="jump"><div class="wrap">
-<span class="lbl">Case studies</span>
+<div class="grp grp-cases"><span class="lbl">Case studies</span>
 <a href="#boursin">Boursin</a>
 <a href="#gogo">GoGo squeeZ</a>
 <a href="#goldfish">Goldfish</a>
-<a href="#hsbc">HSBC</a>
-<a href="#awards">Awards</a>
+<a href="#hsbc">HSBC</a></div>
+<div class="grp grp-recog"><span class="lbl">Recognition</span>
+<a href="#awards">Awards</a></div>
+<div class="grp grp-ai"><span class="lbl">AI workflows</span>
+<a href="#ai-workflows">Career Workbook</a></div>
 </div></nav>
 
 <!-- ===== BOURSIN ===== -->
@@ -110,5 +113,15 @@ aliases: ["/portfolio/"]
 <div class="award"><span><span class="what">Google Home Launch</span> — <span class="who">Adweek Media Plan of the Year (Branded Content / Entertainment)</span></span><span class="yr">2017</span></div>
 <div class="award"><span><span class="what">Google Home Immersive Transit Shelters, Chicago</span> — <span class="who">Gold Obie · Gold Festival of Media · OAAA Plan of the Year</span></span><span class="yr">2017</span></div>
 <div class="award"><span><span class="what">Google Pixel Launch</span> — <span class="who">Silver, Festival of Media</span></span><span class="yr">2017</span></div>
+</section>
+
+<!-- ===== AI WORKFLOWS ===== -->
+<section id="ai-workflows">
+<a class="wf-card" href="/work/career-workbook/">
+<p class="wf-eyebrow">AI Workflow · Free</p>
+<h2 class="head">Career Workbook</h2>
+<p>A template that turns your career history into instructions for Claude, ChatGPT, Gemini or Copilot, so you can score a role's fit before you apply, then tailor your resume, application answers and interview prep.</p>
+<span class="wf-more">See how it works and get the workbook →</span>
+</a>
 </section>
 </div>
