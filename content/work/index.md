@@ -1,6 +1,6 @@
 ---
 title: "Work"
-draft: false
+draft: true
 aliases: ["/portfolio/"]
 ---
 
